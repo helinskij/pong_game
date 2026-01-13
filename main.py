@@ -37,10 +37,10 @@ while game_is_on:
         ball.bounce_x()
     elif ball.xcor()>380:
         ball.refresh()
-        scoreboard.r_point()
+        scoreboard.l_point()
     elif ball.xcor() < -380:
         ball.refresh()
-        scoreboard.l_point()
+        scoreboard.r_point()
 
 
 
